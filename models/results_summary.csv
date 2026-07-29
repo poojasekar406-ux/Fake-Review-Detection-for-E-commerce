@@ -1,0 +1,4 @@
+Model,Test Accuracy,CV Accuracy
+Logistic Regression,1.0000,1.0000 ± 0.0000
+Naive Bayes,1.0000,1.0000 ± 0.0000
+SVM,1.0000,1.0000 ± 0.0000
