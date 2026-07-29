@@ -1,0 +1,16 @@
+
+venv312/
+venv/
+.venv/
+.venv-1/
+__pycache__/
+*.pyc
+*.pyo
+*.pkl
+*.h5
+*.pt
+*.pth
+*.csv
+*.log
+.DS_Store
+Thumbs.db
